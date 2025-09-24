@@ -1,0 +1,52 @@
+# INPUT
+
+# idade = int(input('Digite sua Idade: '))
+# print(f'Você possui {idade} anos!')
+# nascimento = 2025 - idade
+# print(f'Você nasceu no ano de {nascimento}')
+
+# nome = input('Digite seu nome: ')
+# idade = input('Digite sua idade: ')
+
+# print(f'Seu nome é {nome} e sua idade é {idade}.')
+
+# OPERADORES DE ASSOCIAÇÃO
+# nome = "Yuri"
+# pesquisa = "uri"
+# print(pesquisa in nome)
+# print('jones' in nome)
+# print('z' not in nome)
+
+# AREA DO RETÂNGULO
+# base = float(input('Digite a base do retângulo:'))
+# altura = float(input('Digite a altura do retângulo: '))
+# area = base * altura
+# print(f'A área do retângulo é {area}.')
+
+# AREA DO QUADRADO
+# lado = float(input('Digite o valor do lado do quadrado: '))
+# area = lado * lado
+# print(f'A área do quadrado é: {area}')
+
+# DESCONTO
+# valor = float(input('Digite o valor do produto: '))
+# desc = float(input('Digite o desconto que deseja: '))
+# valorDesc = valor - (valor * desc)/100
+# print(f'O valor do produto com desconto é de: {valorDesc}')
+
+# #AREA DO CIRCULO
+# raio = float(input('Digite o raio do circulo: '))
+# area = 3.14 * (raio*raio)
+# print(f'A área do circulo é {area:.2f}.')
+
+# SALARIO
+# salario = float(input('Digite seu salário: '))
+
+# if salario <= 3000:
+#   print('Você é um programador Junior.')
+# elif salario > 3000 and salario <= 6000:
+#   print('Você é um programador Pleno.')
+# elif salario > 6000 and salario <= 15000:
+#   print('Você é um programador Senior')
+# else:
+#   print('Você é um gerente de projetos')
